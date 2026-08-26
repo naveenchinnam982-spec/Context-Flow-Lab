@@ -1,0 +1,6 @@
+{
+  "name": "Context Flow Lab",
+  "description": "A professional conversational AI tool demonstrating multi-turn dialogue context resolution and transparent state tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
